@@ -1,0 +1,113 @@
+:root {
+    --goy: #4564e4; 
+    --qara: #0a0b0d;
+    --boz: #7a7d82;
+    --goy-abb: #1b63ed;
+}
+
+body { font-family: 'FONT_INTER', Arial, sans-serif;}
+
+.bg-white { background-color: white;}
+.bg-gray { background-color: rgb(240, 240, 240);}
+.bg-blue { background-color: rgb(27 99 237);}
+
+.bg-gradient-abb { 
+    background-image: radial-gradient(93.01% 342.43% at 73.44% -11.25%, #2b90ed 0%, #1b63ed 100%);
+}
+.bg-gradient-black {
+    background-image: radial-gradient(45.81% 111.02% at 57.47% 14.48%, #383c46 0%, #24282f 100%);
+}
+
+.sticky {
+    position: sticky;
+}
+
+#logo { color: var(--goy); }
+#logo svg { width: 53px; height: 24px; }
+
+.container { width: 100%; display: flex; margin: auto; }
+.header-container { width: 100%; display: flex; align-items: center; padding: 10px 0;}
+.header-actions { margin-left: auto; display: flex; align-items: center; gap: 12px; }
+.cards-container { width: 100%; display: flex; align-items: center; padding: 16px 16px 32px;}
+
+
+.flex { display: flex; }
+.flex-1 { flex: 1; }
+.inline-flex { display: inline-flex; }
+
+.grid { display: grid; }
+
+.justify-center { justify-content: center;}
+.justify-right { justify-content: end; }
+.justify-strech { justify-content: stretch; }
+.align-center { align-items: center; }
+.justify-between { justify-content: space-between;}
+.gap-40 { gap: 40px }
+.hidden { display: none; }
+.hidden-mobile { display: none; }
+.h-100vh { height: 100vh; }
+.h-50vh { height: 50vh; background-color: red; }
+
+
+.text-style { word-spacing: .32em!important; letter-spacing: .24em!important; }
+
+.text-content-primary { color: #0a0b0d }
+.text-content-secondary { color: rgb(72 74 79) }
+.text-gray { color: rgb(122 125 130)}
+.text-white {color: #fff}
+
+header { height: 60px; padding: 8px 16px; }
+nav { display: none; }
+#search, #call { color: var(--boz); }
+
+.vertical-selection { width: 1px; background-color: #0a0b0d29; height: 1.25rem;}
+.transparent-button { box-sizing: border-box; border: 0 solid; background: none; padding: 4px 8px; }
+.header-btn { display: flex; margin: auto; gap: 4px; }
+#header-btn { background-color: var(--goy-abb); border: 0; width: 217px; height: 40px; border-radius: 10px; }
+
+.cards { width: 100%; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.banner { display:flex; flex-direction: column; grid-column: 1 / -1; width: 100%; border-radius: 24px; overflow: hidden;}
+.card-text-section { display: flex; flex-direction: column; align-items: flex-start; gap: 16px; padding: 32px; }
+.card-title { font-size: 20px; font-weight: 500; line-height: 28px;}
+.card-label { font-size: 14px; font-weight: 500; line-height: 20px; padding: 4px 8px; background-color: #ffffff29; border-radius: 6px; width: fit-content; }
+.card-desc { font-size: 16px; font-weight: 400; line-height: 24px;}
+.card-btn { font-size: 16px; font-weight: 500; line-height: 24px; padding: 11px 19px; background-color: #fff; color: var(--qara); border-radius: 12px; width: fit-content; }
+.card-image-section { display: flex; justify-content: space-between; flex-direction: row; align-items: flex-end;}
+.card-image-icon { display: flex; flex-direction: row; gap: 8px; align-items: center; padding: 0 0 16px 16px;}
+.left-icon, .mid-icon { background-color: #0a0b0d29; width: 40px; height: 40px; border-radius: 40px; display: flex; justify-content: center; align-items: center; }
+.left-icon svg { color: white; transform: rotate(180deg); }
+.mid-icon span, .mid-icon svg { color: white; font-size: 16px;}
+.card-image { display: flex; justify-content: flex-end; align-items: flex-end; width: 125px; height: 156px; background: url('../img/lotereya-small.png');}
+
+
+@media only screen and (min-width: 768px) {
+
+    .container { max-width: 100%; }
+    header { height: 60px; padding: 8px 32px;}
+
+}
+
+@media only screen and (min-width: 1024px) {
+    .container { max-width: 100%; padding-top: 12px; padding-bottom: 12px; }
+
+    .banner { display:flex; flex-direction: row; grid-column: 1 / -1; width: 100%; border-radius: 24px; overflow: hidden;}
+    .card-text-section { flex: 0 0 60%; }
+    .card-title { font-size: 32px; font-weight: 500; line-height: 40px;}
+    .card-image-section { display: flex; flex-direction: column; justify-content: start; flex: 0 0 40%; align-items: end; height: 340px;}
+    .card-image-icon { display: flex; flex-direction: row; gap: 8px; justify-content: center; align-items: center; padding: 16px 16px 0 0; align-items: flex-end;  }
+    .card-image { display: flex; justify-content: center; align-items: center; width: 80%; height: 80%; background: url('../img/lotereya-mid.png') center/cover no-repeat;}
+
+}
+
+@media only screen and (min-width: 1280px) {
+    .container { max-width: 1160px; }    
+    header { height: 80px; padding: 12px 0;}
+    #logo svg { width: initial; height: initial; }
+    nav { display: flex; width: 100%; }
+    .hidden-mobile { display: flex; }
+    .hidden-desktop { display: none; }
+
+    #call svg { width: 16px; height: 16px;}
+    #menu {display: none }
+
+}
